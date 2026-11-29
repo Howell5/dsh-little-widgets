@@ -75,6 +75,7 @@ Requires DSH `>=0.2.2-rc.3`. Restart DSH once; 「小组件」 (Widgets) shows u
 
 - **The data is real.** Every card shows how old its data is and whether the last fetch failed. When a fetch fails it keeps the last good data and marks it stale instead of pretending.
 - **Each card minds its own business.** Refresh schedule, data source and UI belong to the card; one broken card doesn't take the others down.
+- **Cards remember.** For recurring chores — watering plants, taking out the trash, changing a filter — one tap on the card logs it; the card learns the real rhythm from that history and gets more accurate the more you use it. It's not a to-do that disappears once ticked.
 - **Cards are interactive.** Tick off, add and edit to-dos; click a row in a stock, repo or service card to drill into detail. State survives restarts.
 - **Cards can grow.** Behind every card is a full working directory: today it's one number, tomorrow ask the agent to add a chart or an alert.
 
